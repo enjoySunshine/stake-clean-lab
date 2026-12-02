@@ -1,0 +1,13 @@
+{
+  "name": "stake-clean-lab",
+  "version": "7.5.1",
+  "description": "Stake clean layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/boolean-point-on-line": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
